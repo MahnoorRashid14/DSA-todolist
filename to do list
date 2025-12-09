@@ -1,0 +1,15 @@
+# Stack implemented using a simple list
+stack = []
+#Adding tasks
+stack.append("Watch movies")
+stack.append("Go for grocery")
+stack.append("Finish homework") 
+stack.append("Call a friend")     
+stack.append("Pay electricity bill (URGENT)")
+# Display all tasks from top to bottom
+print("All Tasks (Top to Bottom):")
+for task in reversed(stack):
+    print("-", task)
+print("Task completed first (because it's urgent):") 
+urgent_task = stack.pop()
+print(urgent_task)
